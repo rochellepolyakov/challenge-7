@@ -1,0 +1,107 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4de;
+color:#333333;
+}
+
+header{
+background:#1f3c88;
+color:rgb(255, 255, 255);
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:18px;
+padding:0;
+margin:0;
+}
+
+nav a{
+color:rgb(255, 255, 255);
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:rgb(100, 187, 112);
+}
+
+.services{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.service{
+background:rgb(177, 71, 177);
+padding:20px;
+width:250px;
+border-radius:8px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+transition:transform .3s;
+}
+
+.service:hover{
+transform:translateY(-5px);
+}
+
+.cta-editor{
+text-align:center;
+padding:30px;
+background:#2039b6;
+}
+
+input{
+padding:10px;
+font-size:16px;
+margin-right:10px;
+}
+
+button{
+padding:10px 15px;
+background:#d6ac43;
+color:rgb(15, 100, 128);
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#0e2563;
+}
+
+footer{
+background:#e083bf;
+color:rgb(192, 35, 87);
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+@media(max-width:668px){
+
+.services{
+flex-direction:column;
+align-items:center;
+}
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+}
